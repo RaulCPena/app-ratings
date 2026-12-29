@@ -1,0 +1,53 @@
+{
+  "readAt": "2026-12-29T19:35:07Z",
+  "apps": {
+    "6753783449": {
+      "results": [
+        {
+          "trackId": 6753783449,
+          "averageUserRating": 5,
+          "userRatingCount": 1
+        }
+      ],
+      "feed": {
+        "entry": []
+      }
+    },
+    "6762322193": {
+      "results": [
+        {
+          "trackId": 6762322193,
+          "averageUserRating": 5,
+          "userRatingCount": 3
+        }
+      ],
+      "feed": {
+        "entry": []
+      }
+    },
+    "6794788951": {
+      "results": [
+        {
+          "trackId": 6794788951,
+          "averageUserRating": 0,
+          "userRatingCount": 0
+        }
+      ],
+      "feed": {
+        "entry": []
+      }
+    },
+    "6795672837": {
+      "results": [
+        {
+          "trackId": 6795672837,
+          "averageUserRating": 0,
+          "userRatingCount": 0
+        }
+      ],
+      "feed": {
+        "entry": []
+      }
+    }
+  }
+}
